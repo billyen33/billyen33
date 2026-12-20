@@ -7,7 +7,7 @@ I am a Ph.D. student at Stanford University studying Electrical Engineering. I p
 
 I am passionate about low power systems, energy harvesting, and sustainable IoT. I've worked with:
 
-- :robot: Hardware Team at the [NVIDIA GEAR Lab](https://research.nvidia.com/labs/gear/) on open-source robotics hardware
+- :robot: Hardware Team at [NVIDIA GEAR Lab](https://research.nvidia.com/labs/gear/) on open-source robotics hardware
 - :sparkles: Prof. Zerina Kapetanovic at the [Stanford Smart Sensing Systems Lab](https://s4lab.stanford.edu/) on scalable marine sensors
 - :satellite: Prof. Josiah Hester at [Ka Moamoa Lab](https://kamoamoa.com/) on backscatter-enabled low power wireless sensors
 - :battery: Prof. George Wells at [WE BioME Lab](https://www.wells.northwestern.edu/) on robust soil microbial fuel cell design
